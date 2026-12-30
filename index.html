@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>나두교양</title>
+  <meta name="description" content="진성의 평생 교양 커리큘럼. 역사·지리에서 시작해 여섯 영역을 채워 갑니다.">
+  <meta property="og:title" content="나두교양">
+  <meta property="og:image" content="/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="/og.jpg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="app"><div class="wrap">
+    <header class="top">
+      <a class="brand" href="/"><strong>나두교양</strong><span>진성의 평생 교양</span></a>
+      <button class="session-btn" type="button" data-login>체크하려면 PIN</button>
+    </header>
+    <div class="banner" data-banner hidden>체크 저장은 PIN이 준비된 뒤에 열립니다. 지금은 커리큘럼을 볼 수 있습니다.</div>
+    <section class="hero">
+      <h1>여섯 영역을 천천히 채웁니다</h1>
+      <p class="muted">한국사에서 시작해 지리, 동아시아, 세계사로 넓히고, 한 트랙을 나란히 공부합니다.</p>
+      <div class="progress-line"><span>전체 진도</span><strong data-overall>0 / 242 · 0%</strong></div>
+      <div class="bar" aria-hidden="true"><i data-overall-bar></i></div>
+      <div class="radar-wrap">
+        <div data-radar><svg viewBox="0 0 320 320" role="img" aria-label="영역별 완료율 육각형"><polygon points="160,131 183.38268590217984,144.5 183.38268590217984,171.5 160,185 136.61731409782016,171.5 136.61731409782016,144.5" fill="none" stroke="#e4ddd0" stroke-width="1"></polygon><polygon points="160,104 206.7653718043597,131 206.7653718043597,185 160,212 113.23462819564031,185.00000000000003 113.23462819564031,131" fill="none" stroke="#e4ddd0" stroke-width="1"></polygon><polygon points="160,77 230.14805770653953,117.5 230.14805770653953,198.5 160,239 89.85194229346048,198.50000000000003 89.85194229346047,117.5" fill="none" stroke="#e4ddd0" stroke-width="1"></polygon><polygon points="160,50 253.53074360871938,104 253.53074360871938,211.99999999999997 160,266 66.46925639128064,212.00000000000003 66.46925639128064,103.99999999999999" fill="none" stroke="#e4ddd0" stroke-width="1"></polygon><line x1="160" y1="158" x2="160" y2="50" stroke="#e4ddd0"></line><line x1="160" y1="158" x2="253.53074360871938" y2="104" stroke="#e4ddd0"></line><line x1="160" y1="158" x2="253.53074360871938" y2="211.99999999999997" stroke="#e4ddd0"></line><line x1="160" y1="158" x2="160" y2="266" stroke="#e4ddd0"></line><line x1="160" y1="158" x2="66.46925639128064" y2="212.00000000000003" stroke="#e4ddd0"></line><line x1="160" y1="158" x2="66.46925639128064" y2="103.99999999999999" stroke="#e4ddd0"></line><polygon points="160,153.68 163.74122974434877,155.84 163.74122974434877,160.16 160,162.32 156.25877025565123,160.16 156.25877025565123,155.84" fill="rgba(15,107,98,0.22)" stroke="#0f6b62" stroke-width="2"></polygon><circle cx="160" cy="153.68" r="3.5" fill="#0f6b62"></circle><circle cx="163.74122974434877" cy="155.84" r="3.5" fill="#0f6b62"></circle><circle cx="163.74122974434877" cy="160.16" r="3.5" fill="#0f6b62"></circle><circle cx="160" cy="162.32" r="3.5" fill="#0f6b62"></circle><circle cx="156.25877025565123" cy="160.16" r="3.5" fill="#0f6b62"></circle><circle cx="156.25877025565123" cy="155.84" r="3.5" fill="#0f6b62"></circle><text x="160" y="26" text-anchor="middle" dominant-baseline="middle" font-size="11" fill="#3f3a34">역사·지리</text><text x="274.3153532995459" y="92" text-anchor="middle" dominant-baseline="middle" font-size="11" fill="#3f3a34">인문·문학</text><text x="274.3153532995459" y="223.99999999999997" text-anchor="middle" dominant-baseline="middle" font-size="11" fill="#3f3a34">정치·경제</text><text x="160" y="290" text-anchor="middle" dominant-baseline="middle" font-size="11" fill="#3f3a34">과학·기술</text><text x="45.684646700454124" y="224.00000000000006" text-anchor="middle" dominant-baseline="middle" font-size="11" fill="#3f3a34">예술·문화</text><text x="45.68464670045411" y="91.99999999999999" text-anchor="middle" dominant-baseline="middle" font-size="11" fill="#3f3a34">사고·생활</text></svg></div>
+        <div class="legend"><div><b>역사·지리</b> <span data-area-legend="1">0%</span></div><div><b>인문·문학</b> <span data-area-legend="2">0%</span></div><div><b>정치·경제</b> <span data-area-legend="3">0%</span></div><div><b>과학·기술</b> <span data-area-legend="4">0%</span></div><div><b>예술·문화</b> <span data-area-legend="5">0%</span></div><div><b>사고·생활</b> <span data-area-legend="6">0%</span></div></div>
+      </div>
+    </section>
+    <section class="continue" data-continue>
+      <a class="card" href="/track/t01">
+        <div class="kicker">이어서 공부하기</div>
+        <h2>T01 한국사</h2>
+        <p class="muted">선사시대와 고조선의 건국·청동기 문화</p>
+      </a>
+      <a class="card" href="/track/t21">
+        <div class="kicker">함께 가는 트랙</div>
+        <h2>T21 비판적 사고·판단력 (논리·의사결정·미디어 리터러시)</h2>
+        <p class="muted">사실(Fact)과 의견(Opinion) 구분하기, 주장과 근거의 구조 파악</p>
+      </a>
+    </section>
+    <section class="area">
+        <div class="area-head"><h2>역사·지리 (공간 확장 뼈대)</h2><span class="muted" data-area-pct="1">0%</span></div>
+        <div class="tracks"><a class="track-link" href="/track/t01" data-track="T01">
+            <span class="tid">T01</span>
+            <span>한국사<small>현재 유튜브로 학습 중인 출발점 트랙 — 시대 흐름과 현재와의 연결</small></span>
+            <span class="pct" data-track-pct="T01">0%</span>
+          </a><a class="track-link" href="/track/t02" data-track="T02">
+            <span class="tid">T02</span>
+            <span>한국 지리·지역<small>한국사 직후 연결 — 한반도의 자연환경과 팔도·도시의 개성</small></span>
+            <span class="pct" data-track-pct="T02">0%</span>
+          </a><a class="track-link" href="/track/t03" data-track="T03">
+            <span class="tid">T03</span>
+            <span>동아시아(중국·일본) 역사·지리·문화<small>가까운 이웃을 한국과 같은 방식으로 — 비교하며 입체적으로 이해</small></span>
+            <span class="pct" data-track-pct="T03">0%</span>
+          </a><a class="track-link" href="/track/t04" data-track="T04">
+            <span class="tid">T04</span>
+            <span>세계사 (고대~현대)<small>인류 문명의 큰 물결 — 특히 지중해·로마·이탈리아 르네상스 집중 연계</small></span>
+            <span class="pct" data-track-pct="T04">0%</span>
+          </a><a class="track-link" href="/track/t05" data-track="T05">
+            <span class="tid">T05</span>
+            <span>세계 지리<small>지도 위에서 읽는 기후·자원·종교·지정학</small></span>
+            <span class="pct" data-track-pct="T05">0%</span>
+          </a></div>
+      </section><section class="area">
+        <div class="area-head"><h2>인문·사상·문학</h2><span class="muted" data-area-pct="2">0%</span></div>
+        <div class="tracks"><a class="track-link" href="/track/t06" data-track="T06">
+            <span class="tid">T06</span>
+            <span>문학 (한국·동양·서양 고전)<small>인간의 보편적 감정과 시대의 고민을 이야기로 체득하기</small></span>
+            <span class="pct" data-track-pct="T06">0%</span>
+          </a><a class="track-link" href="/track/t07" data-track="T07">
+            <span class="tid">T07</span>
+            <span>철학·사상·종교 (성경 포함 세계 종교)<small>삶의 방향, 윤리적 판단, 신앙과 이성의 대화</small></span>
+            <span class="pct" data-track-pct="T07">0%</span>
+          </a><a class="track-link" href="/track/t08" data-track="T08">
+            <span class="tid">T08</span>
+            <span>언어·외국어 교양 (어원·한자)<small>단어의 뿌리를 알면 사고력과 독해력이 깊어진다 (가벼운 교양 트랙)</small></span>
+            <span class="pct" data-track-pct="T08">0%</span>
+          </a></div>
+      </section><section class="area">
+        <div class="area-head"><h2>정치·경제·사회·법</h2><span class="muted" data-area-pct="3">0%</span></div>
+        <div class="tracks"><a class="track-link" href="/track/t09" data-track="T09">
+            <span class="tid">T09</span>
+            <span>정치·국제관계 (독립 강화 트랙)<small>민주주의의 원리부터 한국 정치, 외교·안보, 시사 읽기까지</small></span>
+            <span class="pct" data-track-pct="T09">0%</span>
+          </a><a class="track-link" href="/track/t10" data-track="T10">
+            <span class="tid">T10</span>
+            <span>경제·금융 상식<small>자본주의의 작동 원리와 현명한 가계·자산 의사결정</small></span>
+            <span class="pct" data-track-pct="T10">0%</span>
+          </a><a class="track-link" href="/track/t11" data-track="T11">
+            <span class="tid">T11</span>
+            <span>생활법률·사회 제도<small>나와 가족을 지키는 실용 법 상식과 사회 구조의 이해</small></span>
+            <span class="pct" data-track-pct="T11">0%</span>
+          </a></div>
+      </section><section class="area">
+        <div class="area-head"><h2>과학·수학·기술</h2><span class="muted" data-area-pct="4">0%</span></div>
+        <div class="tracks"><a class="track-link" href="/track/t12" data-track="T12">
+            <span class="tid">T12</span>
+            <span>자연과학 (물리·화학·생물·지구과학·우주)<small>우주와 자연의 작동 원리를 큰 그림으로 이해하기</small></span>
+            <span class="pct" data-track-pct="T12">0%</span>
+          </a><a class="track-link" href="/track/t13" data-track="T13">
+            <span class="tid">T13</span>
+            <span>수학적 사고·통계<small>계산보다 '원리와 데이터 해석력' 중심의 성인 수학</small></span>
+            <span class="pct" data-track-pct="T13">0%</span>
+          </a><a class="track-link" href="/track/t14" data-track="T14">
+            <span class="tid">T14</span>
+            <span>기술·AI<small>디지털 문명과 인공지능의 원리를 이해하고 도구로 지배하기</small></span>
+            <span class="pct" data-track-pct="T14">0%</span>
+          </a><a class="track-link" href="/track/t15" data-track="T15">
+            <span class="tid">T15</span>
+            <span>환경·기후<small>지구 시스템의 위기와 지속가능한 미래를 보는 눈 (가벼운 교양 트랙)</small></span>
+            <span class="pct" data-track-pct="T15">0%</span>
+          </a></div>
+      </section><section class="area">
+        <div class="area-head"><h2>예술·문화 (독립 심화)</h2><span class="muted" data-area-pct="5">0%</span></div>
+        <div class="tracks"><a class="track-link" href="/track/t16" data-track="T16">
+            <span class="tid">T16</span>
+            <span>미술 (미술사·명화 감상·한국 미술)<small>눈으로 읽는 인류사 — 이탈리아 르네상스와 한국 미학까지</small></span>
+            <span class="pct" data-track-pct="T16">0%</span>
+          </a><a class="track-link" href="/track/t17" data-track="T17">
+            <span class="tid">T17</span>
+            <span>음악 (클래식·서양음악사·국악·대중음악사)<small>귀가 열리면 일상의 감정이 풍요로워진다</small></span>
+            <span class="pct" data-track-pct="T17">0%</span>
+          </a><a class="track-link" href="/track/t18" data-track="T18">
+            <span class="tid">T18</span>
+            <span>건축<small>인간의 삶을 담는 그릇 — 여행과 도시 산책이 달라지는 교양</small></span>
+            <span class="pct" data-track-pct="T18">0%</span>
+          </a><a class="track-link" href="/track/t19" data-track="T19">
+            <span class="tid">T19</span>
+            <span>영화·공연예술 (영화사·연극·뮤지컬)<small>종합예술의 서사와 연출을 읽어내는 즐거움</small></span>
+            <span class="pct" data-track-pct="T19">0%</span>
+          </a><a class="track-link" href="/track/t20" data-track="T20">
+            <span class="tid">T20</span>
+            <span>디자인·사진<small>시각 커뮤니케이션의 기본 원리 (가벼운 교양 트랙)</small></span>
+            <span class="pct" data-track-pct="T20">0%</span>
+          </a></div>
+      </section><section class="area">
+        <div class="area-head"><h2>사고력·라이프스타일</h2><span class="muted" data-area-pct="6">0%</span></div>
+        <div class="tracks"><a class="track-link" href="/track/t21" data-track="T21">
+            <span class="tid">T21</span>
+            <span>비판적 사고·판단력 (논리·의사결정·미디어 리터러시)<small>현명한 선택과 판단을 위한 모든 교양의 운영체제(OS)</small></span>
+            <span class="pct" data-track-pct="T21">0%</span>
+          </a><a class="track-link" href="/track/t22" data-track="T22">
+            <span class="tid">T22</span>
+            <span>심리·건강·인체 (영양 포함)<small>내 몸과 마음, 그리고 자녀의 성장을 과학적으로 이해하기</small></span>
+            <span class="pct" data-track-pct="T22">0%</span>
+          </a><a class="track-link" href="/track/t23" data-track="T23">
+            <span class="tid">T23</span>
+            <span>음식·식문화 &amp; 스포츠 문화사<small>인류의 가장 즐거운 두 가지 문화 — 미식과 스포츠의 인문학 (가벼운 교양 트랙)</small></span>
+            <span class="pct" data-track-pct="T23">0%</span>
+          </a></div>
+      </section>
+    <footer><a href="https://tinalinkeom.vercel.app">티나링크엄</a>으로 돌아가기</footer>
+  </div></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
